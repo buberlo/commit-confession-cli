@@ -1,0 +1,47 @@
+{
+  "name": "commit-confession",
+  "version": "1.0.0",
+  "description": "A guilt-driven git confession CLI that turns 14 days of commits, branch churn, and PR comments into a monk TTS judgment and weekly penance.",
+  "type": "module",
+  "main": "src/cli.js",
+  "bin": {
+    "commit-confession": "bin/commit-confession.js"
+  },
+  "files": [
+    "bin",
+    "src",
+    "test/fixtures",
+    "README.md"
+  ],
+  "scripts": {
+    "start": "node bin/commit-confession.js",
+    "analyze": "node bin/commit-confession.js analyze",
+    "watch": "node bin/commit-confession.js watch",
+    "penance": "node bin/commit-confession.js penance",
+    "dry-run": "node bin/commit-confession.js analyze --dry-run",
+    "test": "node --test test/",
+    "test:watch": "node --test --watch test/"
+  },
+  "keywords": [
+    "git",
+    "cli",
+    "confession",
+    "elevenlabs",
+    "notion",
+    "developer-productivity",
+    "code-review"
+  ],
+  "author": "Commit Confession Contributors",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "chalk": "^5.3.0",
+    "commander": "^12.1.0",
+    "dotenv": "^16.4.5",
+    "node-fetch": "^3.3.2",
+    "node-schedule": "^2.1.1",
+    "simple-git": "^3.25.0"
+  }
+}
